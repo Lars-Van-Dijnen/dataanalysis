@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+data/
+archive/
+hgee_revised/results/source_coding.json

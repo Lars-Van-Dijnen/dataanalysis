@@ -1,0 +1,12 @@
+step,excluded,retained
+Original source records,0,630574
+TEA and age 18-64,557741,72833
+unresolved_route,0,72833
+incomplete_motivations,2535,70298
+missing_or_invalid_TEAJOBEX,0,70298
+unknown_gender,2,70296
+unknown_education,1284,69012
+unknown_country_year,0,69012
+unknown_selected_stage,0,69012
+unknown_or_unlinked_selected_industry,4704,64308
+missing_or_invalid_exact_age,2161,62147

@@ -1,0 +1,13 @@
+{
+  "alpha": 0.05,
+  "contrasts": {"jobs_low": 2, "jobs_high": 4, "wealth_low": 2, "wealth_high": 4},
+  "references": {"gender": 1, "education": 0, "industry": 1, "stage": 1, "country": 1, "year": 2019},
+  "max_iterations": 150,
+  "tolerance": 1e-8,
+  "releases": {
+    "2019": {"file": "GEM 2019 APS Global Individual Level Data_30Jan2021.sav", "sha256": "bcff9f11eb146e8657c3f2130f170aa724e23839aff5be17a73790181793129b"},
+    "2020": {"file": "GEM 2020 APS Global Individual Level Data_Jan2022.sav", "sha256": "1aa66186058864753e8fcd94be5cb763fbb04ec08da6d504c4191ff1e6b3b0e2"},
+    "2021": {"file": "GEM 2021 APS Global Individual Level Data_8Dec2025.sav", "sha256": "ed8b126f4aefb087c9f899b3036f8adaeeaf9cb812436a515eb750758dd22a43"},
+    "2022": {"file": "2022 GEM APS Global Individual Level_9Feb2023.sav", "sha256": "9bfdd8f1c5f83d1100ee7f915281a298026bbf644a272422549bd1fdd53a4567"}
+  }
+}

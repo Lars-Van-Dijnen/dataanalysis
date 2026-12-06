@@ -1,0 +1,2 @@
+cohort_n,n,excluded,hgee,overlap,sum_X,sum_Y,raw_consistency,consistency_status,raw_coverage,coverage_status,benchmark,benchmark_met
+62147,62147,0,19887,1752.0,4755.0,19887,0.36845425867507886,Defined,0.08809775230049781,Defined,0.8,False

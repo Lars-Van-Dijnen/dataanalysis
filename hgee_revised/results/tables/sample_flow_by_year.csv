@@ -1,0 +1,45 @@
+year,step,excluded,retained
+2019,Original source records,0,163006
+2019,TEA and age 18-64,143537,19469
+2019,unresolved_route,0,19469
+2019,incomplete_motivations,619,18850
+2019,missing_or_invalid_TEAJOBEX,0,18850
+2019,unknown_gender,0,18850
+2019,unknown_education,162,18688
+2019,unknown_country_year,0,18688
+2019,unknown_selected_stage,0,18688
+2019,unknown_or_unlinked_selected_industry,1432,17256
+2019,missing_or_invalid_exact_age,310,16946
+2020,Original source records,0,141403
+2020,TEA and age 18-64,124428,16975
+2020,unresolved_route,0,16975
+2020,incomplete_motivations,396,16579
+2020,missing_or_invalid_TEAJOBEX,0,16579
+2020,unknown_gender,0,16579
+2020,unknown_education,516,16063
+2020,unknown_country_year,0,16063
+2020,unknown_selected_stage,0,16063
+2020,unknown_or_unlinked_selected_industry,931,15132
+2020,missing_or_invalid_exact_age,498,14634
+2021,Original source records,0,154397
+2021,TEA and age 18-64,136637,17760
+2021,unresolved_route,0,17760
+2021,incomplete_motivations,962,16798
+2021,missing_or_invalid_TEAJOBEX,0,16798
+2021,unknown_gender,1,16797
+2021,unknown_education,536,16261
+2021,unknown_country_year,0,16261
+2021,unknown_selected_stage,0,16261
+2021,unknown_or_unlinked_selected_industry,1065,15196
+2021,missing_or_invalid_exact_age,614,14582
+2022,Original source records,0,171768
+2022,TEA and age 18-64,153139,18629
+2022,unresolved_route,0,18629
+2022,incomplete_motivations,558,18071
+2022,missing_or_invalid_TEAJOBEX,0,18071
+2022,unknown_gender,1,18070
+2022,unknown_education,70,18000
+2022,unknown_country_year,0,18000
+2022,unknown_selected_stage,0,18000
+2022,unknown_or_unlinked_selected_industry,1276,16724
+2022,missing_or_invalid_exact_age,739,15985

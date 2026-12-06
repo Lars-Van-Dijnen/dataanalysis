@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "source_checks": {
+    "2019": {
+      "status": "PASS",
+      "file": "GEM 2019 APS Global Individual Level Data_30Jan2021.sav",
+      "sha256": "bcff9f11eb146e8657c3f2130f170aa724e23839aff5be17a73790181793129b",
+      "original_rows": 163006,
+      "eligible_tea_rows": 19469,
+      "cohort_rows": 16946,
+      "source_variables_read": 30
+    },
+    "2020": {
+      "status": "PASS",
+      "file": "GEM 2020 APS Global Individual Level Data_Jan2022.sav",
+      "sha256": "1aa66186058864753e8fcd94be5cb763fbb04ec08da6d504c4191ff1e6b3b0e2",
+      "original_rows": 141403,
+      "eligible_tea_rows": 16975,
+      "cohort_rows": 14634,
+      "source_variables_read": 30
+    },
+    "2021": {
+      "status": "PASS",
+      "file": "GEM 2021 APS Global Individual Level Data_8Dec2025.sav",
+      "sha256": "ed8b126f4aefb087c9f899b3036f8adaeeaf9cb812436a515eb750758dd22a43",
+      "original_rows": 154397,
+      "eligible_tea_rows": 17760,
+      "cohort_rows": 14582,
+      "source_variables_read": 30
+    },
+    "2022": {
+      "status": "PASS",
+      "file": "2022 GEM APS Global Individual Level_9Feb2023.sav",
+      "sha256": "9bfdd8f1c5f83d1100ee7f915281a298026bbf644a272422549bd1fdd53a4567",
+      "original_rows": 171768,
+      "eligible_tea_rows": 18629,
+      "cohort_rows": 15985,
+      "source_variables_read": 30
+    }
+  },
+  "fixture": {
+    "status": "PASS",
+    "cohort_n": 5,
+    "n": 4,
+    "excluded": 1,
+    "hgee": 3,
+    "overlap": 1.5,
+    "sum_X": 2.25,
+    "sum_Y": 3,
+    "raw_consistency": 0.6666666666666666,
+    "consistency_status": "Defined",
+    "raw_coverage": 0.5,
+    "coverage_status": "Defined",
+    "benchmark": 0.8,
+    "benchmark_met": false,
+    "zero_denominator_checks": "PASS",
+    "unrounded_benchmark_check": "PASS"
+  },
+  "regression_checks": {
+    "RQ1": {
+      "max_beta_difference": 1.38222766565832e-13,
+      "max_cr1_difference": 5.532380109585233e-14,
+      "status": "PASS",
+      "reference_codes": {
+        "gender": 1,
+        "education": 0,
+        "industry": 1,
+        "stage": 1,
+        "country": 1,
+        "year": 2019
+      },
+      "converged": true,
+      "iterations": 6
+    },
+    "RQ2": {
+      "max_beta_difference": 1.212363542890671e-13,
+      "max_cr1_difference": 2.5516047608142856e-14,
+      "status": "PASS",
+      "reference_codes": {
+        "gender": 1,
+        "education": 0,
+        "industry": 1,
+        "stage": 1,
+        "country": 1,
+        "year": 2019
+      },
+      "converged": true,
+      "iterations": 6
+    }
+  },
+  "real_data_benchmarks": {
+    "status": "PASS",
+    "n": 62147,
+    "hgee": 19887,
+    "countries": 66,
+    "above_crossover_n": 809,
+    "above_crossover_hgee": 404,
+    "above_crossover_hgee_share": 0.49938195302843014,
+    "rq1_or": {
+      "D": 1.1692972883942372,
+      "W": 1.1227374717134007,
+      "F": 1.0206519234739857,
+      "J": 0.9163801460926156
+    },
+    "rq2_interaction_or": 1.0017488993123058,
+    "rq2_interaction_p": 0.7669710190374162,
+    "rq2_changes_pp": [
+      -3.313710457065866,
+      -3.405950865631718
+    ]
+  },
+  "sample_flow_check": "PASS",
+  "cohort": {
+    "data/analysis/principal_sample.csv": "408b078b11257d4dcbf02572ab9ecfaa08b4a327528fd28dfb0833d3c769a21e"
+  },
+  "centering_means": {
+    "W": 3.400695126072055,
+    "J": 3.8312549278323975
+  },
+  "rq3": {
+    "cohort_n": 62147,
+    "n": 62147,
+    "excluded": 0,
+    "hgee": 19887,
+    "overlap": 1752.0,
+    "sum_X": 4755.0,
+    "sum_Y": 19887,
+    "raw_consistency": 0.36845425867507886,
+    "consistency_status": "Defined",
+    "raw_coverage": 0.08809775230049781,
+    "coverage_status": "Defined",
+    "benchmark": 0.8,
+    "benchmark_met": false
+  },
+  "python": "3.11.15",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "pyreadstat": "1.3.7",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "python-docx": "1.2.0",
+    "matplotlib": "3.11.2"
+  },
+  "code_sha256": {
+    "hgee_revised/cohort.py": "9f41f4ff45788070671fb13bf9d282c76997cf832570c32bdd5b7bbd4512d269",
+    "hgee_revised/config.json": "0ffeb64cb788b7a06a6282d445200ee28a958c0e22f962dc8a48f512f1749c73",
+    "hgee_revised/export_fsqca_paper.py": "3e2c3ded238250e919be8a4b7db60eaa7f233b117adefa644cf32a78be0add48",
+    "hgee_revised/export_tables.py": "3a34e199cd385a9be0c438d0678a92382a7286761ad720b11d7badee8a004ed2",
+    "hgee_revised/figures.py": "7bc528d2d1156e2cf203b1186bf4afa56a20e0f90c07d1be1badb6018d7d0a93",
+    "hgee_revised/fsqca.py": "da9eca2eaa2199b6e802dfbe35e29e465b8c141c6417c9095a6aa4df2e5eb5ea",
+    "hgee_revised/model_core.py": "00256d85cf3f5a5d51f0d3c48bc7004af3063bf802015c360eabc51b5f48fd93",
+    "hgee_revised/run_all.py": "e91608eff5a436d9c6211b86d76b60860179c63c56bdff38473b31a463eccf38",
+    "hgee_revised/source_metadata.py": "8200af4a5dde0b86f4455ff6e32f2822e5c5a26c897fe9e80ced8650ebc3ea12",
+    "hgee_revised/validate.py": "261bcbdf3c94747d7f92f177a2aeb400da3713f965faf4eb8193076cde6511e0",
+    "requirements.txt": "7da68be0993f88d9a2111c7011032642d1aa3d5bd6fa1a83806c0d1f2688ab04"
+  },
+  "outputs_sha256": {
+    "figures/figure1_rq1.pdf": "b0059c8be58e5c25866d74cfe99f1fab0c744f2043fe6b0c2e3196d9cd475197",
+    "figures/figure1_rq1.png": "d963ee6448251ff721ef43208c5741f173ce8021191edb80f75c267a17818658",
+    "figures/figure1_rq1.svg": "cdf7e44c3b75f91c6cbdc6c091d94b6058be94ec6b3a0a9c735a9e5d896c6d3f",
+    "figures/figure1_rq1_caption.md": "6521576541755b5cb6401198e4fa4cfb22abfb071e8a4baa0a83320b689b373b",
+    "figures/figure2_rq2.pdf": "32482afef10b293dee58e7c22da726dfd1ee870fa6e8e4d244eb22422405aa75",
+    "figures/figure2_rq2.png": "e75f5d8c268c006e2892b07b0ef9b22856a0b85dcb9e105673584b0a1d24cdde",
+    "figures/figure2_rq2.svg": "34c44256565f1508437e96bb1a685c3223e2c73f66cc55ade0ca4b1e7c872ae4",
+    "figures/figure2_rq2_caption.md": "877c19cc5934e3f842b5c76e8b0743815c687f7bb816aaca8d05171664fbd21a",
+    "fsqca_paper_tables.docx": "7cf13fb9049afb2b7e38589fc0ae051c72e9dd9dc5c1c2eb9312cbb89be32413",
+    "source_coding.json": "77ab07de2c825b1bcad2fd4e4ce006eb427d2c985ee62d73c3de840e41cdcafb",
+    "tables/all_model_coefficients.csv": "73058bda0db041b0aa437ddcb09584903d86017e0a8836d63305ecdde9072157",
+    "tables/analysis_samples.csv": "b46207faf9d41696a676f3fd0eb9166a548ec8963f15caa19d9ee57014fd8319",
+    "tables/main_regression_table.csv": "8654cb5a0a1e7dfde35eefe36cbf3d9237b30f1a372fdb2cd236e814bb1b7b88",
+    "tables/main_tables.docx": "e6c85ae0947ea2f3ad6ae24efbb58532d3f4b8cd6af377b0efabf20243f7d58f",
+    "tables/rq2_contrasts.csv": "0b50bdf0afca56e1fb4772160a6107943114e1815f81a1deb81d843b213fb96c",
+    "tables/rq2_predictions.csv": "239518b97f5b580f2972ee3e97c49b2316a539949e0a9326a96b2ec073c5a120",
+    "tables/rq3_membership_distribution.csv": "62558d5373013c3561b5ec686fc7f82ea4ed91551ae4cd54d3a0a696475f2948",
+    "tables/rq3_sufficiency.csv": "911c464283f77cbc043bb5e1d1536a9b2f37531e4606514115bf5ac8e0cd1e9d",
+    "tables/sample_flow.csv": "fc9b051eb097c227d07d049896d6a2b1dde80f6687f216f450c31a1e4feb652b",
+    "tables/sample_flow_by_year.csv": "0311047ec1b8182f52cfdd9dfcf0109eaa7d59f5fb3ad1cc05f0363e066a4f9b"
+  }
+}

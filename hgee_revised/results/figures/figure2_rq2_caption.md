@@ -1,0 +1,1 @@
+Predictions average over the observed estimation cohort. Shading and bars are pointwise 95% country-clustered delta-method intervals. H2a is assessed using the wealth × jobs-scarce interaction coefficient.
